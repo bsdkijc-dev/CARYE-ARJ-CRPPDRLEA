@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/producer_inclusion_scenarios.schema.json",
+  "title": "producer_inclusion_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "inclusion_id",
+    "producer_segment_id",
+    "barrier_type",
+    "accommodation_provided",
+    "non_discriminatory_referral_flag"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "inclusion_id": {
+      "type": "string"
+    },
+    "producer_segment_id": {
+      "type": "string"
+    },
+    "barrier_type": {
+      "type": "string"
+    },
+    "accommodation_provided": {
+      "type": "string"
+    },
+    "non_discriminatory_referral_flag": {
+      "type": "boolean"
+    }
+  }
+}

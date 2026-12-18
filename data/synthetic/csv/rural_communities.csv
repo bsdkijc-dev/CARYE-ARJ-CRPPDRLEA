@@ -1,0 +1,13 @@
+record_id,data_origin,synthetic_flag,created_at,schema_version,provenance_status,community_id,community_name,agro_ecological_zone,remoteness_tier,annual_disaster_freq_sim,bmkg_station_distance_km_sim,digital_connectivity_score_sim
+COM-01,SYNTHETIC_PILOT_V1,True,2026-12-18T09:00:00Z,1.0.0,SYNTHETIC_NON_OBSERVED,COM-01,Fictional_Central_Java_Lowland,lowland_irrigated_paddy,moderate,1.43,60.9,0.36
+COM-02,SYNTHETIC_PILOT_V1,True,2026-12-18T09:00:00Z,1.0.0,SYNTHETIC_NON_OBSERVED,COM-02,Fictional_West_Java_Upland,highland_horticulture,moderate,3.43,28.4,0.63
+COM-03,SYNTHETIC_PILOT_V1,True,2026-12-18T09:00:00Z,1.0.0,SYNTHETIC_NON_OBSERVED,COM-03,Fictional_East_Java_Rainfed,rainfed_upland_crop,high,1.9,67.2,0.29
+COM-04,SYNTHETIC_PILOT_V1,True,2026-12-18T09:00:00Z,1.0.0,SYNTHETIC_NON_OBSERVED,COM-04,Fictional_South_Sulawesi_Paddy,lowland_irrigated_paddy,high,4.06,55.4,0.44
+COM-05,SYNTHETIC_PILOT_V1,True,2026-12-18T09:00:00Z,1.0.0,SYNTHETIC_NON_OBSERVED,COM-05,Fictional_NTB_Dryland,mixed_livestock_crop,very_high,2.04,60.8,0.62
+COM-06,SYNTHETIC_PILOT_V1,True,2026-12-18T09:00:00Z,1.0.0,SYNTHETIC_NON_OBSERVED,COM-06,Fictional_NTT_Savanna,mixed_livestock_crop,very_high,3.98,23.3,0.49
+COM-07,SYNTHETIC_PILOT_V1,True,2026-12-18T09:00:00Z,1.0.0,SYNTHETIC_NON_OBSERVED,COM-07,Fictional_Lampung_Coast,coastal_aquaculture,high,1.54,42.5,0.72
+COM-08,SYNTHETIC_PILOT_V1,True,2026-12-18T09:00:00Z,1.0.0,SYNTHETIC_NON_OBSERVED,COM-08,Fictional_North_Sumatra_Highland,highland_horticulture,moderate,1.46,43.0,0.42
+COM-09,SYNTHETIC_PILOT_V1,True,2026-12-18T09:00:00Z,1.0.0,SYNTHETIC_NON_OBSERVED,COM-09,Fictional_West_Kalimantan_Riverine,rainfed_upland_crop,high,3.49,29.3,0.57
+COM-10,SYNTHETIC_PILOT_V1,True,2026-12-18T09:00:00Z,1.0.0,SYNTHETIC_NON_OBSERVED,COM-10,Fictional_Maluku_Fisher_Village,small_scale_fisheries,very_high,3.59,6.8,0.8
+COM-11,SYNTHETIC_PILOT_V1,True,2026-12-18T09:00:00Z,1.0.0,SYNTHETIC_NON_OBSERVED,COM-11,Fictional_Banten_Pond_Belt,coastal_aquaculture,moderate,1.46,9.8,0.3
+COM-12,SYNTHETIC_PILOT_V1,True,2026-12-18T09:00:00Z,1.0.0,SYNTHETIC_NON_OBSERVED,COM-12,Fictional_Central_Sulawesi_Coastal,small_scale_fisheries,high,3.36,61.6,0.37

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/youth_climate_service_employment_profiles.schema.json",
+  "title": "youth_climate_service_employment_profiles",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "employment_id",
+    "youth_segment_id",
+    "role_title",
+    "commissioning_entity_mock",
+    "demand_verified_flag",
+    "paid_flag",
+    "monthly_remuneration_idr_sim",
+    "payment_reliability_score_sim",
+    "worker_protection_bpjs_mock",
+    "is_unpaid_volunteer"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "employment_id": {
+      "type": "string"
+    },
+    "youth_segment_id": {
+      "type": "string"
+    },
+    "role_title": {
+      "type": "string"
+    },
+    "commissioning_entity_mock": {
+      "type": "string"
+    },
+    "demand_verified_flag": {
+      "type": "boolean"
+    },
+    "paid_flag": {
+      "type": "boolean"
+    },
+    "monthly_remuneration_idr_sim": {
+      "type": "integer"
+    },
+    "payment_reliability_score_sim": {
+      "type": "number"
+    },
+    "worker_protection_bpjs_mock": {
+      "type": "boolean"
+    },
+    "is_unpaid_volunteer": {
+      "type": "boolean"
+    }
+  }
+}

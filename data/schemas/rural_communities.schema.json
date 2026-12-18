@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/rural_communities.schema.json",
+  "title": "rural_communities",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "community_id",
+    "community_name",
+    "agro_ecological_zone",
+    "remoteness_tier",
+    "annual_disaster_freq_sim",
+    "bmkg_station_distance_km_sim",
+    "digital_connectivity_score_sim"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "community_name": {
+      "type": "string"
+    },
+    "agro_ecological_zone": {
+      "type": "string"
+    },
+    "remoteness_tier": {
+      "type": "string"
+    },
+    "annual_disaster_freq_sim": {
+      "type": "number"
+    },
+    "bmkg_station_distance_km_sim": {
+      "type": "number"
+    },
+    "digital_connectivity_score_sim": {
+      "type": "number"
+    }
+  }
+}

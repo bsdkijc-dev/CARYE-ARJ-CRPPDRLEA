@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/parametric_trigger_scenarios.schema.json",
+  "title": "parametric_trigger_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "trigger_id",
+    "product_id",
+    "hazard_id",
+    "index_variable",
+    "observation_window_days",
+    "trigger_threshold_sim",
+    "simulated_index_value",
+    "triggered_flag",
+    "max_payout_idr_sim",
+    "simulated_payout_idr",
+    "data_quality_score_sim",
+    "spatial_mismatch_km_sim"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "trigger_id": {
+      "type": "string"
+    },
+    "product_id": {
+      "type": "string"
+    },
+    "hazard_id": {
+      "type": "string"
+    },
+    "index_variable": {
+      "type": "string"
+    },
+    "observation_window_days": {
+      "type": "integer"
+    },
+    "trigger_threshold_sim": {
+      "type": "number"
+    },
+    "simulated_index_value": {
+      "type": "number"
+    },
+    "triggered_flag": {
+      "type": "boolean"
+    },
+    "max_payout_idr_sim": {
+      "type": "integer"
+    },
+    "simulated_payout_idr": {
+      "type": "integer"
+    },
+    "data_quality_score_sim": {
+      "type": "number"
+    },
+    "spatial_mismatch_km_sim": {
+      "type": "number"
+    }
+  }
+}

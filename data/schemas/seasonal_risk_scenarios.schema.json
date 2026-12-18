@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/seasonal_risk_scenarios.schema.json",
+  "title": "seasonal_risk_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "seasonal_risk_id",
+    "community_id",
+    "hazard_id",
+    "season_code",
+    "enso_regime",
+    "planting_window_sensitivity_sim"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "seasonal_risk_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "hazard_id": {
+      "type": "string"
+    },
+    "season_code": {
+      "type": "string"
+    },
+    "enso_regime": {
+      "type": "string"
+    },
+    "planting_window_sensitivity_sim": {
+      "type": "number"
+    }
+  }
+}

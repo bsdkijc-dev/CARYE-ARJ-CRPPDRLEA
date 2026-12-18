@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/aggregate_producer_segments.schema.json",
+  "title": "aggregate_producer_segments",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "producer_segment_id",
+    "community_id",
+    "land_size_tier",
+    "inclusion_cohort",
+    "primary_livelihood",
+    "monthly_net_income_idr_sim",
+    "income_volatility_index_sim",
+    "protection_gap_flag",
+    "household_count_aggregate"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "producer_segment_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "land_size_tier": {
+      "type": "string"
+    },
+    "inclusion_cohort": {
+      "type": "string"
+    },
+    "primary_livelihood": {
+      "type": "string"
+    },
+    "monthly_net_income_idr_sim": {
+      "type": "integer"
+    },
+    "income_volatility_index_sim": {
+      "type": "number"
+    },
+    "protection_gap_flag": {
+      "type": "boolean"
+    },
+    "household_count_aggregate": {
+      "type": "integer"
+    }
+  }
+}

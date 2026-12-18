@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/regulatory_instruments.schema.json",
+  "title": "regulatory_instruments",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "instrument_id",
+    "identifier",
+    "official_title",
+    "issuing_institution",
+    "effective_date",
+    "legal_status",
+    "source_url",
+    "verification_status",
+    "regulatory_uncertainty_flag",
+    "is_synthetic_placeholder"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "instrument_id": {
+      "type": "string"
+    },
+    "identifier": {
+      "type": "string"
+    },
+    "official_title": {
+      "type": "string"
+    },
+    "issuing_institution": {
+      "type": "string"
+    },
+    "effective_date": {
+      "type": "string"
+    },
+    "legal_status": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string"
+    },
+    "verification_status": {
+      "type": "string"
+    },
+    "regulatory_uncertainty_flag": {
+      "type": "boolean"
+    },
+    "is_synthetic_placeholder": {
+      "type": "boolean"
+    }
+  }
+}

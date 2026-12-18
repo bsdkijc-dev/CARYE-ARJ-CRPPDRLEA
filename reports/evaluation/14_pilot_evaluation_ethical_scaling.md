@@ -1,0 +1,15 @@
+# Report 14 — Pilot Evaluation & Ethical Scaling Framework
+
+> **Status:** `SYNTHETIC_NON_OBSERVED` pilot draft — seed `20261218` — generated `2026-12-18`.
+> **Non-Regulated Boundary:** Research, civic-information, and administrative-support prototype only.
+
+## Executive Substance
+
+Establishes 120 simulated evaluation indicators (`is_observed_real_world = False`) and mandatory human sign-off gates before any real-world outreach, fieldwork, or publication.
+
+## Evidence vs. Assumptions vs. Simulated Outputs
+
+- **Verified evidence:** Official Indonesian statutory/portal metadata isolated in `data/reference/official_sources_metadata.csv`.
+- **Assumptions:** Fictional 12-community rural archetypes, editable income/subsidy thresholds, CPU-first local execution.
+- **Simulated outputs:** All metrics from `data/synthetic/carye_61_synthetic.duckdb` are modeled pilot figures—never observed real-world claims or impacts.
+- **Policy recommendation:** Maintain strict legal-boundary separation, track OJK parametric standardization (target 2027), and require explicit human approval before Phase 5 handoff.

@@ -1,0 +1,655 @@
+{
+  "agent": "CARYE-ARJ-CRPPDRLEA v1.0",
+  "phase": "Phase_4_Verified_Locally",
+  "seed": 20261218,
+  "generated_at": "2026-12-18T09:05:00Z",
+  "total_datasets": 28,
+  "total_synthetic_rows": 6102,
+  "file_count": 161,
+  "files": {
+    ".gitignore": {
+      "sha256": "04b64f6a0c57d7086f780d872b36e0594dd0616b7b492e87c4ab9acab35c3189",
+      "bytes": 45
+    },
+    "CHANGELOG.md": {
+      "sha256": "b8ed6cd0d80c9ff12e3681237d2696d95b5eec874deb00abcb36b5b1dd5636a0",
+      "bytes": 143
+    },
+    "CITATION.cff": {
+      "sha256": "69396a41551a75f45d0fa59c9ccf2b953c64d4e4a74313d5f5d40acc6c5bd389",
+      "bytes": 109
+    },
+    "LICENSE": {
+      "sha256": "e1b9f5f23a0efa44aa233899d968046118b2171919eabce7324c76d93a1fb479",
+      "bytes": 71
+    },
+    "README.md": {
+      "sha256": "975e5a6aebbf66aa7280263a2d88aeb54ef7d5b3a8a11caf56fa1352ec72ff1f",
+      "bytes": 631
+    },
+    "data/reference/official_sources_metadata.csv": {
+      "sha256": "a3bc0c6ed4f4afae76b95b416209f193d958a2b0b3f2daafc945011e29b1b57e",
+      "bytes": 1007
+    },
+    "data/schemas/aggregate_producer_segments.schema.json": {
+      "sha256": "3a48d8c4222567f323150a69d9c97e268c6d55e3b17697b886fe4f56f6e3dd69",
+      "bytes": 1515
+    },
+    "data/schemas/aggregate_youth_segments.schema.json": {
+      "sha256": "8d38c04d672a300f6bab69ba1bc774d6b22188086858c891cc48f37ad98c458a",
+      "bytes": 1462
+    },
+    "data/schemas/agricultural_exposure_scenarios.schema.json": {
+      "sha256": "34865f6950161b05709e08338c9937c266f3c670b5feeb9199d8b6888a382fde",
+      "bytes": 1515
+    },
+    "data/schemas/agricultural_risk_categories.schema.json": {
+      "sha256": "00dca52ec8601bcf625137001c1f4c3dce40aec4648cdbdac2c5bfe001ef0557",
+      "bytes": 1105
+    },
+    "data/schemas/basis_risk_scenarios.schema.json": {
+      "sha256": "2e4443721a735f8c160d49e26265c022092829260427477d35c472131d9326ae",
+      "bytes": 1560
+    },
+    "data/schemas/claims_documentation_scenarios.schema.json": {
+      "sha256": "045f3c1b27e6e9476101667b05a632eddc30bbc6d8c4dbb5ee7705031dbdd5aa",
+      "bytes": 1678
+    },
+    "data/schemas/climate_data_records.schema.json": {
+      "sha256": "cdee0832f63eef8cfa7c512a798907c6e29fee6096bc7571056d42299426c8c5",
+      "bytes": 1381
+    },
+    "data/schemas/climate_hazard_scenarios.schema.json": {
+      "sha256": "1367acf35a06f6c727ab1f1ef5d437844d229977f901ed90aa4ae11ee2cd69c4",
+      "bytes": 1344
+    },
+    "data/schemas/climate_risk_pool_scenarios.schema.json": {
+      "sha256": "5c126cbcd568d1419e0e6719bdc31d30200b0b8a6d1ed924485913e730716da3",
+      "bytes": 1555
+    },
+    "data/schemas/crop_calendar_scenarios.schema.json": {
+      "sha256": "c4a428d113a2b7ad36917e7ed9c120c26a59eb5ce48344c6567cded50fdb232c",
+      "bytes": 1377
+    },
+    "data/schemas/evaluation_indicators.schema.json": {
+      "sha256": "dfba49427fe9fdf2af516c875bd0892043b4b958ea48aab6aaf206ff1aee9e68",
+      "bytes": 1253
+    },
+    "data/schemas/evidence_records.schema.json": {
+      "sha256": "cf06e1bc5768721597fa7dc64520c73a7e20ecf12db74fc92e1da11dd810a4a5",
+      "bytes": 1082
+    },
+    "data/schemas/fraud_privacy_scenarios.schema.json": {
+      "sha256": "446356aa8ea092fe20a00e4a1f8571c0bfa2a47261e8250c018b4ec2543979b7",
+      "bytes": 1106
+    },
+    "data/schemas/insurance_affordability_scenarios.schema.json": {
+      "sha256": "26139dbb0c8657b30de998de37b0bd1dbbf28f1a407b3dc5f6e49c1aa087cb76",
+      "bytes": 1659
+    },
+    "data/schemas/insurance_distribution_governance_scenarios.schema.json": {
+      "sha256": "d8ee31b33d2c05d77fa3f635c93a624e39fefe661bffffe6ee527b48970fbe2a",
+      "bytes": 1375
+    },
+    "data/schemas/insurance_literacy_scenarios.schema.json": {
+      "sha256": "a431bf5a22ced22f1df8ce0f56348db71399e36adbc9a3f70546ec77026946b1",
+      "bytes": 1201
+    },
+    "data/schemas/insurance_product_profiles.schema.json": {
+      "sha256": "aeef02e32c72ef721fe5dead3c4bba225646778cfd5ddfe3acffa26ae0ab3beb",
+      "bytes": 1637
+    },
+    "data/schemas/livestock_aquaculture_risk_scenarios.schema.json": {
+      "sha256": "defd64acbd8a42dedb7be928b2a56e74e270b8eaa649808465148345b8211c1e",
+      "bytes": 1406
+    },
+    "data/schemas/parametric_trigger_scenarios.schema.json": {
+      "sha256": "1b12498b88bfbf8fb2cdfe981bdee9844350445e7da01a1ece46d047e1b5e152",
+      "bytes": 1720
+    },
+    "data/schemas/policy_interventions.schema.json": {
+      "sha256": "e0f45b10394e21348cd8de0cbc08c5dee8121ff90c137f0d9702f5f4fdd949b1",
+      "bytes": 1378
+    },
+    "data/schemas/policy_subsidy_scenarios.schema.json": {
+      "sha256": "225b900446e8b0d60b625799d7130d976751e4eaa77e858c931535b0479dd654",
+      "bytes": 1411
+    },
+    "data/schemas/producer_inclusion_scenarios.schema.json": {
+      "sha256": "d2b2c4ee27608156948edab154c3a667a2549d07028db7f723e03a7b0d45709f",
+      "bytes": 1165
+    },
+    "data/schemas/regulatory_instruments.schema.json": {
+      "sha256": "c785775132079b81988e9987df9aa1c3085b1c158b5af7409db2c19c5480e7ee",
+      "bytes": 1524
+    },
+    "data/schemas/regulatory_provisions.schema.json": {
+      "sha256": "0d063fcbfc2289cb68f1e29e33ec3a46f61f7f62f5a4b5e9aec5f052cb770ba7",
+      "bytes": 1080
+    },
+    "data/schemas/resilient_asset_scenarios.schema.json": {
+      "sha256": "a07da2c115ce5155c03003aa2ba0c4c175fbd1494272769dc561bdd2bc69b3ab",
+      "bytes": 1250
+    },
+    "data/schemas/rural_communities.schema.json": {
+      "sha256": "f5b9626289d31a7c00b2e1e2bb805c115bff5adda70c4a11f0525ee6116a8555",
+      "bytes": 1330
+    },
+    "data/schemas/seasonal_risk_scenarios.schema.json": {
+      "sha256": "cb7583b65721705f537bd6ddf7e4fdab0d58f401225db56a6cc7c6844c42f6a2",
+      "bytes": 1188
+    },
+    "data/schemas/youth_climate_service_employment_profiles.schema.json": {
+      "sha256": "35f08a72e09606a39d615ac372f6a24ff9c8157c82c9dfa4423aaada2fc74aa6",
+      "bytes": 1633
+    },
+    "data/synthetic/carye_61_synthetic.db": {
+      "sha256": "4fc58e726b567d0c1959fd355047281750ae6bed318f421fa87bcd1b0eaf85e0",
+      "bytes": 1191936
+    },
+    "data/synthetic/carye_61_synthetic.duckdb": {
+      "sha256": "89ecd73289df65e63d096585ca5be198d87ce7a579fb0596d6b80c636377d34e",
+      "bytes": 7614464
+    },
+    "data/synthetic/csv/aggregate_producer_segments.csv": {
+      "sha256": "4504d66ee27f862da260a517e79836c74e584949206690bc0da17b19ddd1661c",
+      "bytes": 101272
+    },
+    "data/synthetic/csv/aggregate_youth_segments.csv": {
+      "sha256": "93963db4013377bc0443f334aea87e60850d46f2fd2e47b1495f08aa156ea2f2",
+      "bytes": 102875
+    },
+    "data/synthetic/csv/agricultural_exposure_scenarios.csv": {
+      "sha256": "5fdbbdb75298218e935c8f7ab5f58b664573faf1b3a7758c296e3825359f4e13",
+      "bytes": 30897
+    },
+    "data/synthetic/csv/agricultural_risk_categories.csv": {
+      "sha256": "bc9620faa65faf57cf14bb3fbc6751df3945b5fe2ccc554d2ee5a3a02174e655",
+      "bytes": 15840
+    },
+    "data/synthetic/csv/basis_risk_scenarios.csv": {
+      "sha256": "aa6a4d212a41112fc176fce035bd110d658bc56cd50f017a1705e6a9cbee7e02",
+      "bytes": 32998
+    },
+    "data/synthetic/csv/claims_documentation_scenarios.csv": {
+      "sha256": "ef12ff1722fc22c3446a842dd43c19236e52375d69fcd41eba9e7ac2d380ba83",
+      "bytes": 30113
+    },
+    "data/synthetic/csv/climate_data_records.csv": {
+      "sha256": "9ee62e512a656dfc33fbca445f49ff7f7b51bd05aa4e597758335b96bbe96be8",
+      "bytes": 34850
+    },
+    "data/synthetic/csv/climate_hazard_scenarios.csv": {
+      "sha256": "ff183b689c3cb3a7178bb8c848b17a3eab90622a54c37c22dcb324d2fe1dfdf8",
+      "bytes": 36551
+    },
+    "data/synthetic/csv/climate_risk_pool_scenarios.csv": {
+      "sha256": "9bf2b48ec0bc6f72a76794b4901383a52437e45d939ba847cb40ba822bd36061",
+      "bytes": 24555
+    },
+    "data/synthetic/csv/crop_calendar_scenarios.csv": {
+      "sha256": "7b97f54dc97a1dcd3288974b1cb7da37804a484daf618cdb188c6a046b0bdafe",
+      "bytes": 21517
+    },
+    "data/synthetic/csv/evaluation_indicators.csv": {
+      "sha256": "87556decb8516d7b805d603a2e861580a61e70c6ea2c39eaaded1f291ccdbf93",
+      "bytes": 18078
+    },
+    "data/synthetic/csv/evidence_records.csv": {
+      "sha256": "74b488f04705e251aeb12526b4aa6b7a742d8f604d5eb13774fbb16fc6432943",
+      "bytes": 42454
+    },
+    "data/synthetic/csv/fraud_privacy_scenarios.csv": {
+      "sha256": "3267b1330e5612b7c7da9d84bb6485ec398bbf3d5b98c75f96260fcf381f2f58",
+      "bytes": 27095
+    },
+    "data/synthetic/csv/insurance_affordability_scenarios.csv": {
+      "sha256": "28675fa395f05b3036e929bf15424fa65cfc2af96578bfd42022f0ce2b4f63ca",
+      "bytes": 30613
+    },
+    "data/synthetic/csv/insurance_distribution_governance_scenarios.csv": {
+      "sha256": "e4d2c812cfa9de8e477a407de95e10e38dafa45688759530303b1910bb6bafde",
+      "bytes": 22512
+    },
+    "data/synthetic/csv/insurance_literacy_scenarios.csv": {
+      "sha256": "bf83d4c4158a20df383f125dc1a3da381efa6080680b3b67c8b30d22a30c5bea",
+      "bytes": 29122
+    },
+    "data/synthetic/csv/insurance_product_profiles.csv": {
+      "sha256": "86e6ff460ba2bb80d5534be7a8b416738bc58d0b20fa38d3333fd3abe71e5a79",
+      "bytes": 44198
+    },
+    "data/synthetic/csv/livestock_aquaculture_risk_scenarios.csv": {
+      "sha256": "7722910031992c4ecdca97f67f7d1685bc36b1b5b2144e68926875eecd48b84a",
+      "bytes": 22680
+    },
+    "data/synthetic/csv/parametric_trigger_scenarios.csv": {
+      "sha256": "3cc8a1f1a2bec92a28fd7563112b81ba0df5d141b351f7ea6abb9be5380d2960",
+      "bytes": 42647
+    },
+    "data/synthetic/csv/policy_interventions.csv": {
+      "sha256": "c1d680c321ae9fa19bee9f0d896a3138866c3f109498e2b18bb80ea697d9877c",
+      "bytes": 30878
+    },
+    "data/synthetic/csv/policy_subsidy_scenarios.csv": {
+      "sha256": "58e32e7a33ff05891af747d52819fb24e3ab49299ac366ce2fd9ae01659b9e6c",
+      "bytes": 25777
+    },
+    "data/synthetic/csv/producer_inclusion_scenarios.csv": {
+      "sha256": "6167bf29a24474add9fba7efc9d4720e7be6a393ad4f997fc9595c4c47e06654",
+      "bytes": 28754
+    },
+    "data/synthetic/csv/regulatory_instruments.csv": {
+      "sha256": "33ca9315991dfd3f51d04b7fc7ced6e7778f2673d060aec5600b59ba8528ce1d",
+      "bytes": 41394
+    },
+    "data/synthetic/csv/regulatory_provisions.csv": {
+      "sha256": "ec155eb2512d854c18352680aae41538f30faef0e6ce040b879757c2e47ce352",
+      "bytes": 64861
+    },
+    "data/synthetic/csv/resilient_asset_scenarios.csv": {
+      "sha256": "b6f1f3843d345626d4db3898679cda612b0a9ed68b55a8c9c467f1ee4183466a",
+      "bytes": 20392
+    },
+    "data/synthetic/csv/rural_communities.csv": {
+      "sha256": "550253f9d403d192413a47038d5dce86ef127a02a5c149345b15b22c2de50d73",
+      "bytes": 2158
+    },
+    "data/synthetic/csv/seasonal_risk_scenarios.csv": {
+      "sha256": "f12af89ccc582d0cf0d28ef34ede0f817296f2f4f1c285d430c6b15192cefc7f",
+      "bytes": 26350
+    },
+    "data/synthetic/csv/youth_climate_service_employment_profiles.csv": {
+      "sha256": "c2cfc8d5f80f3ea3eee5990712c81874db5ee5acde96d3c4fdd915252ad805d0",
+      "bytes": 56822
+    },
+    "data/synthetic/parquet/aggregate_producer_segments.parquet": {
+      "sha256": "0ad10571d0ae1e99e200d8e4a788d03bb53512f9d58e0597d10ea8ee016d38e8",
+      "bytes": 23973
+    },
+    "data/synthetic/parquet/aggregate_youth_segments.parquet": {
+      "sha256": "7c87706cf4fc307dc2824afd4d9f76594e6cccd44f7af09b1f9531f42856f25a",
+      "bytes": 18955
+    },
+    "data/synthetic/parquet/agricultural_exposure_scenarios.parquet": {
+      "sha256": "c3039c05d54147b4de04bbf7f1084e91844262e9ba3adc2c617c12571c309faf",
+      "bytes": 19284
+    },
+    "data/synthetic/parquet/agricultural_risk_categories.parquet": {
+      "sha256": "16cf7f1f0c9a65d03c60a1f6f866db9d7a6bbff12264c12770491c6e9cde199c",
+      "bytes": 8578
+    },
+    "data/synthetic/parquet/basis_risk_scenarios.parquet": {
+      "sha256": "dff89324498643d84cd935490e9cb090a3636dfb788f0c0c75ce1930e6895545",
+      "bytes": 17821
+    },
+    "data/synthetic/parquet/claims_documentation_scenarios.parquet": {
+      "sha256": "f1cd3801af9917f9f7d4c55755b85a9de63cf3f7d75072ebf477dd5aef380a62",
+      "bytes": 14698
+    },
+    "data/synthetic/parquet/climate_data_records.parquet": {
+      "sha256": "5230ed7d795baa8d59f90d76fd9b9165d0d16c3e210ab486dda1a8f5adc9f7a6",
+      "bytes": 13130
+    },
+    "data/synthetic/parquet/climate_hazard_scenarios.parquet": {
+      "sha256": "832b277c24dc8c1b6ccaca289fccf798443c1019ef67d2b9e7d39ec666a25ba5",
+      "bytes": 13991
+    },
+    "data/synthetic/parquet/climate_risk_pool_scenarios.parquet": {
+      "sha256": "0d0d7ec703d45637e2c70edff6eec263c0688700dc9c939c2ccfbd86c3900ab7",
+      "bytes": 13499
+    },
+    "data/synthetic/parquet/crop_calendar_scenarios.parquet": {
+      "sha256": "8994f019d7ad538a9eb47bf23b8af00ce9a379e184d5562cf4937654fb938efa",
+      "bytes": 11627
+    },
+    "data/synthetic/parquet/evaluation_indicators.parquet": {
+      "sha256": "2024d2154d336645fc6c6f0ba7eafca4242f9f44884cf8adc6fda22a101ed88f",
+      "bytes": 11766
+    },
+    "data/synthetic/parquet/evidence_records.parquet": {
+      "sha256": "3820ca8a9c91a0dc444f78cccba76c82c5ee99a91b87a422fc81445da187d4b0",
+      "bytes": 10467
+    },
+    "data/synthetic/parquet/fraud_privacy_scenarios.parquet": {
+      "sha256": "b7508e0bea1c970b332a3b1f1f3176e6ff67cadb005d0ca4f3fe6d86bfd3b54b",
+      "bytes": 9375
+    },
+    "data/synthetic/parquet/insurance_affordability_scenarios.parquet": {
+      "sha256": "30be727bbd58d3c8a96de50c0b2a8f6f31cf14ba59785db85ebedc5dc5d19d4d",
+      "bytes": 18278
+    },
+    "data/synthetic/parquet/insurance_distribution_governance_scenarios.parquet": {
+      "sha256": "27849271e321aedfad768bf562e9ae8f6459d41a860a907084ea011cfb6a4825",
+      "bytes": 10997
+    },
+    "data/synthetic/parquet/insurance_literacy_scenarios.parquet": {
+      "sha256": "617b86e0fe7a3e56096f75f976c930c17ff7f4e8628df19501594a21d62d9f4d",
+      "bytes": 11602
+    },
+    "data/synthetic/parquet/insurance_product_profiles.parquet": {
+      "sha256": "2c33fbdc23c5034bd7bb3056e5e0240a4c16e6654e863aa690861c48ce19897c",
+      "bytes": 17734
+    },
+    "data/synthetic/parquet/livestock_aquaculture_risk_scenarios.parquet": {
+      "sha256": "acb5e0c2249144c6e40647c8c5d45aa2ee478c80f1d3c9cbf0fd3f8e5c63314f",
+      "bytes": 12107
+    },
+    "data/synthetic/parquet/parametric_trigger_scenarios.parquet": {
+      "sha256": "f77ab300283ba3202406d513cd6373ab315a8fd11311fe020c001785126be93f",
+      "bytes": 23344
+    },
+    "data/synthetic/parquet/policy_interventions.parquet": {
+      "sha256": "c834f3cccb8f0876dedbde6e5fd37f1649bc8e5ef846bff4cecd833931006d01",
+      "bytes": 13143
+    },
+    "data/synthetic/parquet/policy_subsidy_scenarios.parquet": {
+      "sha256": "9d50825ae0eb0ce382aea98a72197f7167ac94dc8e80606ff54a8009618448e9",
+      "bytes": 13435
+    },
+    "data/synthetic/parquet/producer_inclusion_scenarios.parquet": {
+      "sha256": "eb408de978d7c724b56bef411f0fb7487a049d27f600149d44b56872833504d7",
+      "bytes": 10615
+    },
+    "data/synthetic/parquet/regulatory_instruments.parquet": {
+      "sha256": "95c6aacf4f3a3180fe4d68bfe00df07aac5552e23ca3e5c92684a77687242655",
+      "bytes": 15516
+    },
+    "data/synthetic/parquet/regulatory_provisions.parquet": {
+      "sha256": "b86552313c2291bd8e8ee62f56be37d041e3fc58ed020e0e5b3562ce0d9bae3e",
+      "bytes": 15539
+    },
+    "data/synthetic/parquet/resilient_asset_scenarios.parquet": {
+      "sha256": "3afb1ff19aa1537f0e4e653a22a758e930dac20cfba5b16cc6f419e719def1db",
+      "bytes": 12718
+    },
+    "data/synthetic/parquet/rural_communities.parquet": {
+      "sha256": "fca7e488841d219bb57e79569c40a8d0297f7ecd3a859aee313b05dedd38ce99",
+      "bytes": 9551
+    },
+    "data/synthetic/parquet/seasonal_risk_scenarios.parquet": {
+      "sha256": "be78ed690e9f903613ca22e749999a8265430a59939d98ba6086bf5f59378cab",
+      "bytes": 11356
+    },
+    "data/synthetic/parquet/youth_climate_service_employment_profiles.parquet": {
+      "sha256": "af31e050319183e097a41d5395f23162210f669ecbbbce565a90fd49f8aaba9a",
+      "bytes": 17785
+    },
+    "governance/approval_register.csv": {
+      "sha256": "f73685e354351b9ebc7f20da1c0722a240944935d1b0352ff38fa610c1e9cd2c",
+      "bytes": 560
+    },
+    "governance/data_provenance_register.csv": {
+      "sha256": "23e2b489239c03ee6ddd1995a997ae2310f26faace40a17e560d21da451d8042",
+      "bytes": 2347
+    },
+    "governance/publication_checklist.md": {
+      "sha256": "6590f747f6dda1aeb10085993347d0125476bfacf20469f3f98f7b760f524709",
+      "bytes": 341
+    },
+    "governance/risk_register.csv": {
+      "sha256": "3b4c4ad6f13c99b5f5f3d58318dcac4425390cd3be0a27e7027b7fb2990962d3",
+      "bytes": 647
+    },
+    "notebooks/01_climate_risk_exploration.ipynb": {
+      "sha256": "0cf9389919794bfc1efc986fa6d036bc6cea9858219cb40e11b3cb1bdf884ef7",
+      "bytes": 918
+    },
+    "notebooks/02_exposure_vulnerability.ipynb": {
+      "sha256": "a8b77adbd4c30d616381b1b6eaebca50099ffccc5643a9ae6bb52c5c4ad225d4",
+      "bytes": 921
+    },
+    "notebooks/03_product_transparency.ipynb": {
+      "sha256": "575e7bdee5556a09f307ff3b373cc31601a72ce59b6fe1741bf954f4057f0ace",
+      "bytes": 922
+    },
+    "notebooks/04_parametric_triggers.ipynb": {
+      "sha256": "7b07000434a0dad9ade4b237c47a1d109451deac587c39ef90e7bb433a15d867",
+      "bytes": 912
+    },
+    "notebooks/05_basis_risk_equity.ipynb": {
+      "sha256": "ed8c96ebc0dcceb738fef047a9cd98c1542d38e8e29e74a7b73e068df0b799eb",
+      "bytes": 933
+    },
+    "notebooks/06_risk_pooling_governance.ipynb": {
+      "sha256": "ec76a4cd4e72f6732ef2b0b5c657f7d5298bdd18d0980d7aca977a956da2c742",
+      "bytes": 922
+    },
+    "notebooks/07_claims_procedural_justice.ipynb": {
+      "sha256": "59ac2305a7fbab6b37b947b4c79a21f5ea83aab1bb9e7659eed48dbbe226435d",
+      "bytes": 925
+    },
+    "notebooks/08_youth_decent_work.ipynb": {
+      "sha256": "27daf284cd8e3446da775021aada0572f4173cfe62355fd47c2d6f7e04806c79",
+      "bytes": 923
+    },
+    "notebooks/09_policy_evaluation.ipynb": {
+      "sha256": "b204e8583e5e9d7823bafec743d51dd88188d63e8ff3fdae5c86ac20e3549076",
+      "bytes": 926
+    },
+    "pyproject.toml": {
+      "sha256": "da008854ce086cd18e8257525aaaaf2de3e04c6e053285621c7e7445da0b3e1f",
+      "bytes": 170
+    },
+    "reports/audit/08_consumer_protection_anti_exploitation.md": {
+      "sha256": "68067b22109998bacdb257cd372b65adab52f1adeb59d23cde0143313b6edb1a",
+      "bytes": 1256
+    },
+    "reports/audit/11_synthetic_dataset_provenance_register.md": {
+      "sha256": "6fed30b2f35776bb62ce2741af10ee7e51513dfd65e390d7d3c98ed1d18f20f3",
+      "bytes": 1116
+    },
+    "reports/audit/12_quality_assurance_validation_report.md": {
+      "sha256": "0fea59a9e5576c4e2c0da8e18d6af8925797c3e8ee3f911d396488e084a28ad9",
+      "bytes": 1124
+    },
+    "reports/evaluation/14_pilot_evaluation_ethical_scaling.md": {
+      "sha256": "12ea50d24f7a01fbae436806ee7f85b0217245bec42492243112bb3188f0e3f8",
+      "bytes": 1113
+    },
+    "reports/evaluation/figures/affordability_by_subsidy_tier.png": {
+      "sha256": "06c8507407fafce03325bc081f3488627cf875cae3209b538a6c82a7253c61f3",
+      "bytes": 58517
+    },
+    "reports/evaluation/figures/basis_risk_classification.png": {
+      "sha256": "dd8793e7b55ce09c91554ffe6c6dc96955ac308469a59e57018ffd52ad1e6ed5",
+      "bytes": 67274
+    },
+    "reports/evaluation/figures/policy_20_scenarios_equity_cost.png": {
+      "sha256": "5b35af7540fe234127771b21b028677aec26ad97a1ea32215ca190299ed0fdfd",
+      "bytes": 88522
+    },
+    "reports/evaluation/figures/youth_remuneration_by_role.png": {
+      "sha256": "63e78f19642328437c4985979eda508e14d2ec3186362b8b585f957b2e84d405",
+      "bytes": 78621
+    },
+    "reports/policy/03_protection_access_affordability_gaps.md": {
+      "sha256": "d8ca6a3a4ceebe27f18672feaa0d655275983d08226a5cd62324e5d04207ca9e",
+      "bytes": 1156
+    },
+    "reports/policy/05_community_risk_pooling_solidarity_governance.md": {
+      "sha256": "26bba2a22ba2124544edaaa903c94b85141028d5fc71ef429707200e2c879b7a",
+      "bytes": 1201
+    },
+    "reports/policy/07_rural_youth_decent_work_blueprint.md": {
+      "sha256": "3e64997d70da6a32b423a6fb4df288ee2325f387f2a64dc9eec1bd873a0a3d36",
+      "bytes": 1160
+    },
+    "reports/policy/09_subsidy_equity_policy_simulation.md": {
+      "sha256": "296f352819ded5c2f6cc3ed06ee54fb7b1dcf94d1fc28f1ced6f22bdb5433c52",
+      "bytes": 1213
+    },
+    "reports/technical/01_regulatory_landscape_indonesia.md": {
+      "sha256": "7384baf0284e6e709bbb3406ec34f64d566a7908cd534093beb17c61f0570dee",
+      "bytes": 1419
+    },
+    "reports/technical/02_climate_risk_disproportionate_exposure.md": {
+      "sha256": "14161e47cdd6cf2b557df0bc347713bf28f9dd1102c2a249c0580c90c2f77b88",
+      "bytes": 1201
+    },
+    "reports/technical/04_parametric_protection_basis_risk.md": {
+      "sha256": "1f7721d2408dded1ce067878407fd0fc48b0097f3c82b0780bcebfb31f703149",
+      "bytes": 1325
+    },
+    "reports/technical/06_procedural_justice_claims_support.md": {
+      "sha256": "c7f79e70b99e9f3d7bb565d777a71c912721e999c7e9354ff4f67d996b42f223",
+      "bytes": 1192
+    },
+    "reports/technical/10_jpais_integration_architecture.md": {
+      "sha256": "8474770f4471e19a7ca8b6bce3a277224afb3a5bb018275e68c174d821d95392",
+      "bytes": 1151
+    },
+    "reports/technical/13_zero_cost_local_deployment_guide.md": {
+      "sha256": "a4c60a9a6967972a4e07eef419ce5f0646cd6365830d6072183fcbde42da5884",
+      "bytes": 1116
+    },
+    "requirements.txt": {
+      "sha256": "f4fc7433dd9154ad18c62950b10d11e80dd820d5f12762df9eabb14a8cd56ebe",
+      "bytes": 121
+    },
+    "src/carye_arj_crppdrlea/__init__.py": {
+      "sha256": "9dc3cfc26f2ecb13fb60c0209b079ed7f35a6b0bbc6fd04501cf4dcd4ded92b4",
+      "bytes": 295
+    },
+    "src/carye_arj_crppdrlea/agricultural_exposure/__init__.py": {
+      "sha256": "34896cffbac6a70e67569de90a611c62ca27b601dfa516c275db093bcefd7c84",
+      "bytes": 94
+    },
+    "src/carye_arj_crppdrlea/agricultural_exposure/core.py": {
+      "sha256": "6839d1a0327ffd3fef76032e5c8662791f4f595bd7f0e3df56282f81a21d254b",
+      "bytes": 584
+    },
+    "src/carye_arj_crppdrlea/basis_risk/__init__.py": {
+      "sha256": "bbe5d7f83270d57b709855505678ab4c08c4556bf8fdc4a0bb7cbbfc71b06277",
+      "bytes": 79
+    },
+    "src/carye_arj_crppdrlea/basis_risk/core.py": {
+      "sha256": "785718923d69e8edcbdd4f673b8e06471597d21fa3d4ce284e05973faf030c7b",
+      "bytes": 679
+    },
+    "src/carye_arj_crppdrlea/claims_support/__init__.py": {
+      "sha256": "f5303b90972a4784212f0427a1e5a64e68ba3fd314887743aacf6d3cba54590f",
+      "bytes": 83
+    },
+    "src/carye_arj_crppdrlea/claims_support/core.py": {
+      "sha256": "e7dae11296c51ee64917acd8fab42a9ab5e6f15292303bf16b18adf92fe0ff55",
+      "bytes": 235
+    },
+    "src/carye_arj_crppdrlea/climate/__init__.py": {
+      "sha256": "93b150fac60720472f0914e556104fe67d9e499d8a8132de12edc4001a6b4d50",
+      "bytes": 91
+    },
+    "src/carye_arj_crppdrlea/climate/core.py": {
+      "sha256": "5e2cdbc54649b831692aa0e09170f8094addace810a604b6bcfd83c41bb70b1f",
+      "bytes": 505
+    },
+    "src/carye_arj_crppdrlea/employment/__init__.py": {
+      "sha256": "957ca495cc42b6f58814f7844f4dcd0e32b1f8d1db2bd8dd94900460a28a875e",
+      "bytes": 72
+    },
+    "src/carye_arj_crppdrlea/employment/core.py": {
+      "sha256": "4099969ed3261ec63852583654a0043bab81ae44d0aa2c7908f0263930ad5af4",
+      "bytes": 500
+    },
+    "src/carye_arj_crppdrlea/evaluation/__init__.py": {
+      "sha256": "191d6d862c7384ace432892a9520e44d660adaa2cebf97ee5ce7961490c465cc",
+      "bytes": 76
+    },
+    "src/carye_arj_crppdrlea/evaluation/core.py": {
+      "sha256": "f8534a58eaedb6a552b684a1b314ab55f2b021e82102104715cbec3293a48210",
+      "bytes": 241
+    },
+    "src/carye_arj_crppdrlea/governance/__init__.py": {
+      "sha256": "c6eb78d7b363359ba5182987835d93e387f076eb22e57c6e80815cd1c146d3d6",
+      "bytes": 68
+    },
+    "src/carye_arj_crppdrlea/governance/core.py": {
+      "sha256": "b190a1b606724ef6b37548fa4b3d055dd9deeb25195461d1ba1290498695047c",
+      "bytes": 324
+    },
+    "src/carye_arj_crppdrlea/insurance/__init__.py": {
+      "sha256": "d055e4a022b579b1ec4dd5c46874856406b66e52fd8ed9cfcfd3d93bf2a92762",
+      "bytes": 81
+    },
+    "src/carye_arj_crppdrlea/insurance/core.py": {
+      "sha256": "32e4ef870532f17d4ed9d99e4f8e3dba1e525ad29e94e20c231026b335d35ac0",
+      "bytes": 462
+    },
+    "src/carye_arj_crppdrlea/parametric/__init__.py": {
+      "sha256": "c28ac43fc436f9043641bccb32eac245c79d6b6db074b41761751b05e370c8f5",
+      "bytes": 75
+    },
+    "src/carye_arj_crppdrlea/parametric/core.py": {
+      "sha256": "0ae419ec324d699afe8f1d4d260dd0cd2eaeb16a1efae598aee774d0d57a7500",
+      "bytes": 492
+    },
+    "src/carye_arj_crppdrlea/policy/__init__.py": {
+      "sha256": "20e2277362eab7e9a0c1da51a16a7f9da347d6fa164c4070c6344b90d76e5c88",
+      "bytes": 77
+    },
+    "src/carye_arj_crppdrlea/policy/core.py": {
+      "sha256": "10d6d8a5eb07d86409c6c5d714f893c6f23406fcee2f6bcbc9e77497dbb2c8ca",
+      "bytes": 217
+    },
+    "src/carye_arj_crppdrlea/regulatory/__init__.py": {
+      "sha256": "96027ba3fda2261b2d9f08fee1919a30fecf2ead0248b28d71cc31300447ba95",
+      "bytes": 76
+    },
+    "src/carye_arj_crppdrlea/regulatory/core.py": {
+      "sha256": "d1a148fea9f02d4ec4f1a2af431789a5bfaf47a0103e4cf2aa204081cc690dc7",
+      "bytes": 539
+    },
+    "src/carye_arj_crppdrlea/risk_pooling/__init__.py": {
+      "sha256": "223d49105a7e84f5694792be9507a9670a41689ac66e5c5064244f565be2abca",
+      "bytes": 75
+    },
+    "src/carye_arj_crppdrlea/risk_pooling/core.py": {
+      "sha256": "b490394b073367d614e52be3d296962f4b809fcabc5c9f9df3a1083cbb6c61eb",
+      "bytes": 232
+    },
+    "tests/conftest.py": {
+      "sha256": "12d9604870a8e50d4083bdfbf3b03e35822efafb7b9478574d38bd69a1dcefb2",
+      "bytes": 452
+    },
+    "tests/test_basis_risk.py": {
+      "sha256": "432ea5988e2430a2c7bf4da32fba00f9adcc2d5dd6d4795613bd85c050db4b7b",
+      "bytes": 1835
+    },
+    "tests/test_climate_provenance.py": {
+      "sha256": "9524b514a865617d4f1cf4205fbce584dec97bdc52c0fc362b98ab0350acdf23",
+      "bytes": 965
+    },
+    "tests/test_employment.py": {
+      "sha256": "c41b82059368a1ff08f37abadae8eafa3ae673bb6fa9614799cc560163f93ce4",
+      "bytes": 2401
+    },
+    "tests/test_exposure.py": {
+      "sha256": "a9b93242c4e33ae591b099a896edbf6749fdcea6a6763611b1c79e9fa37ef86c",
+      "bytes": 1957
+    },
+    "tests/test_parametric_triggers.py": {
+      "sha256": "927e45e5ce46a4211978698eced9e0461c0ff38285d305c270ca72b48065588c",
+      "bytes": 1142
+    },
+    "tests/test_privacy.py": {
+      "sha256": "209295fe2b91862b14c2e0dcb18860f8edfe5a1442c3f7e515df80270ca70e84",
+      "bytes": 1661
+    },
+    "tests/test_product_mapping.py": {
+      "sha256": "2e8a5bc95f8906cba17b38e0088a8dbf776f34ec360302ae05a30ea6b9cc268b",
+      "bytes": 1331
+    },
+    "tests/test_regulatory_boundaries.py": {
+      "sha256": "d40b052cd32a354c3fa9559f06cff0855818f9a446c107ef6c4e20838744a4e2",
+      "bytes": 1442
+    },
+    "tests/test_risk_pooling.py": {
+      "sha256": "188da9f576f4e01536893f5b61c48de3ed01f946d40b83822bdec43051647d8e",
+      "bytes": 1302
+    },
+    "tests/test_synthetic_data.py": {
+      "sha256": "a2ea88a6780465d9cc282cf30aa12180454c5ce898cb068f331ba4b987c9f679",
+      "bytes": 1432
+    }
+  }
+}

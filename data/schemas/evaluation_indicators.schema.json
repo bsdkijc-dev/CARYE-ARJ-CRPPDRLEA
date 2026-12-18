@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/evaluation_indicators.schema.json",
+  "title": "evaluation_indicators",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "indicator_id",
+    "intervention_id",
+    "domain",
+    "metric_type",
+    "baseline_value_sim",
+    "target_value_sim",
+    "is_observed_real_world"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "indicator_id": {
+      "type": "string"
+    },
+    "intervention_id": {
+      "type": "string"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "metric_type": {
+      "type": "string"
+    },
+    "baseline_value_sim": {
+      "type": "number"
+    },
+    "target_value_sim": {
+      "type": "number"
+    },
+    "is_observed_real_world": {
+      "type": "boolean"
+    }
+  }
+}

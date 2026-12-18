@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/climate_risk_pool_scenarios.schema.json",
+  "title": "climate_risk_pool_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "pool_id",
+    "community_id",
+    "model_type",
+    "requires_ojk_insurance_licence",
+    "reserve_adequacy_ratio_sim",
+    "catastrophe_concentration_risk_sim",
+    "participatory_governance_score_sim",
+    "holds_deposits_flag",
+    "unauthorised_scheme_flag"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "pool_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "model_type": {
+      "type": "string"
+    },
+    "requires_ojk_insurance_licence": {
+      "type": "boolean"
+    },
+    "reserve_adequacy_ratio_sim": {
+      "type": "number"
+    },
+    "catastrophe_concentration_risk_sim": {
+      "type": "number"
+    },
+    "participatory_governance_score_sim": {
+      "type": "number"
+    },
+    "holds_deposits_flag": {
+      "type": "boolean"
+    },
+    "unauthorised_scheme_flag": {
+      "type": "boolean"
+    }
+  }
+}

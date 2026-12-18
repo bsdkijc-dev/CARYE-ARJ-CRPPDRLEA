@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/fraud_privacy_scenarios.schema.json",
+  "title": "fraud_privacy_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "fp_id",
+    "threat_category",
+    "control_mechanism",
+    "pdp_compliant_flag",
+    "contains_pii_flag"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "fp_id": {
+      "type": "string"
+    },
+    "threat_category": {
+      "type": "string"
+    },
+    "control_mechanism": {
+      "type": "string"
+    },
+    "pdp_compliant_flag": {
+      "type": "boolean"
+    },
+    "contains_pii_flag": {
+      "type": "boolean"
+    }
+  }
+}

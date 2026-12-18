@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/aggregate_youth_segments.schema.json",
+  "title": "aggregate_youth_segments",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "youth_segment_id",
+    "community_id",
+    "age_band",
+    "education_tier",
+    "gender_group",
+    "disability_inclusive_flag",
+    "digital_access_tier",
+    "primary_employment_barrier",
+    "youth_count_aggregate"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "youth_segment_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "age_band": {
+      "type": "string"
+    },
+    "education_tier": {
+      "type": "string"
+    },
+    "gender_group": {
+      "type": "string"
+    },
+    "disability_inclusive_flag": {
+      "type": "boolean"
+    },
+    "digital_access_tier": {
+      "type": "string"
+    },
+    "primary_employment_barrier": {
+      "type": "string"
+    },
+    "youth_count_aggregate": {
+      "type": "integer"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/insurance_affordability_scenarios.schema.json",
+  "title": "insurance_affordability_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "affordability_id",
+    "producer_segment_id",
+    "product_id",
+    "annual_premium_idr_sim",
+    "subsidy_rate_sim",
+    "net_out_of_pocket_idr_sim",
+    "premium_to_annual_income_ratio",
+    "affordable_under_2pct_threshold",
+    "seasonal_cashflow_barrier_flag",
+    "trust_barrier_flag"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "affordability_id": {
+      "type": "string"
+    },
+    "producer_segment_id": {
+      "type": "string"
+    },
+    "product_id": {
+      "type": "string"
+    },
+    "annual_premium_idr_sim": {
+      "type": "integer"
+    },
+    "subsidy_rate_sim": {
+      "type": "number"
+    },
+    "net_out_of_pocket_idr_sim": {
+      "type": "integer"
+    },
+    "premium_to_annual_income_ratio": {
+      "type": "number"
+    },
+    "affordable_under_2pct_threshold": {
+      "type": "boolean"
+    },
+    "seasonal_cashflow_barrier_flag": {
+      "type": "boolean"
+    },
+    "trust_barrier_flag": {
+      "type": "boolean"
+    }
+  }
+}

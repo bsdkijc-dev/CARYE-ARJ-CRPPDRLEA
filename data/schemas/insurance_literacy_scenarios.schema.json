@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/insurance_literacy_scenarios.schema.json",
+  "title": "insurance_literacy_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "literacy_id",
+    "producer_segment_id",
+    "topic",
+    "language",
+    "comprehension_score_sim",
+    "anti_misselling_compliant"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "literacy_id": {
+      "type": "string"
+    },
+    "producer_segment_id": {
+      "type": "string"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "comprehension_score_sim": {
+      "type": "number"
+    },
+    "anti_misselling_compliant": {
+      "type": "boolean"
+    }
+  }
+}

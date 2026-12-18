@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/agricultural_risk_categories.schema.json",
+  "title": "agricultural_risk_categories",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "risk_category_id",
+    "sector",
+    "risk_class",
+    "risk_name",
+    "potentially_insurable_flag"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "risk_category_id": {
+      "type": "string"
+    },
+    "sector": {
+      "type": "string"
+    },
+    "risk_class": {
+      "type": "string"
+    },
+    "risk_name": {
+      "type": "string"
+    },
+    "potentially_insurable_flag": {
+      "type": "boolean"
+    }
+  }
+}

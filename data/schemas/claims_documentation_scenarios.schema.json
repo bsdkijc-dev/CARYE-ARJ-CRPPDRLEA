@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/claims_documentation_scenarios.schema.json",
+  "title": "claims_documentation_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "claim_doc_id",
+    "producer_segment_id",
+    "product_id",
+    "checklist_completeness_score_sim",
+    "weather_reference_attached",
+    "photo_evidence_guidance_followed",
+    "event_chronology_complete",
+    "escalation_pathway_documented",
+    "adjudicates_claim_flag",
+    "guarantees_payout_flag"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "claim_doc_id": {
+      "type": "string"
+    },
+    "producer_segment_id": {
+      "type": "string"
+    },
+    "product_id": {
+      "type": "string"
+    },
+    "checklist_completeness_score_sim": {
+      "type": "number"
+    },
+    "weather_reference_attached": {
+      "type": "boolean"
+    },
+    "photo_evidence_guidance_followed": {
+      "type": "boolean"
+    },
+    "event_chronology_complete": {
+      "type": "boolean"
+    },
+    "escalation_pathway_documented": {
+      "type": "boolean"
+    },
+    "adjudicates_claim_flag": {
+      "type": "boolean"
+    },
+    "guarantees_payout_flag": {
+      "type": "boolean"
+    }
+  }
+}

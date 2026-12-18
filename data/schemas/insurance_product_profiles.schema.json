@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/insurance_product_profiles.schema.json",
+  "title": "insurance_product_profiles",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "product_id",
+    "product_label",
+    "category",
+    "covered_peril_group",
+    "deductible_pct_sim",
+    "annual_premium_idr_sim",
+    "coverage_limit_idr_sim",
+    "subsidy_eligible_model",
+    "regulatory_status",
+    "exclusions_disclosed_flag",
+    "is_real_offer"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "product_id": {
+      "type": "string"
+    },
+    "product_label": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "covered_peril_group": {
+      "type": "string"
+    },
+    "deductible_pct_sim": {
+      "type": "number"
+    },
+    "annual_premium_idr_sim": {
+      "type": "integer"
+    },
+    "coverage_limit_idr_sim": {
+      "type": "integer"
+    },
+    "subsidy_eligible_model": {
+      "type": "boolean"
+    },
+    "regulatory_status": {
+      "type": "string"
+    },
+    "exclusions_disclosed_flag": {
+      "type": "boolean"
+    },
+    "is_real_offer": {
+      "type": "boolean"
+    }
+  }
+}

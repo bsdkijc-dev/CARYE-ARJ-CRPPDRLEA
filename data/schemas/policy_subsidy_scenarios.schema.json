@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/policy_subsidy_scenarios.schema.json",
+  "title": "policy_subsidy_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "subsidy_id",
+    "scenario_number",
+    "scenario_code",
+    "subsidy_rate_sim",
+    "annual_fiscal_cost_idr_sim",
+    "projected_coverage_gain_pp_sim",
+    "debt_trap_avoidance_flag",
+    "eligibility_basis"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "subsidy_id": {
+      "type": "string"
+    },
+    "scenario_number": {
+      "type": "integer"
+    },
+    "scenario_code": {
+      "type": "string"
+    },
+    "subsidy_rate_sim": {
+      "type": "number"
+    },
+    "annual_fiscal_cost_idr_sim": {
+      "type": "integer"
+    },
+    "projected_coverage_gain_pp_sim": {
+      "type": "number"
+    },
+    "debt_trap_avoidance_flag": {
+      "type": "boolean"
+    },
+    "eligibility_basis": {
+      "type": "string"
+    }
+  }
+}

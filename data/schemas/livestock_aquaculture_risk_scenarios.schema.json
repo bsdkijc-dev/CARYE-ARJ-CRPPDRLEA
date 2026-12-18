@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/livestock_aquaculture_risk_scenarios.schema.json",
+  "title": "livestock_aquaculture_risk_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "la_risk_id",
+    "community_id",
+    "risk_category_id",
+    "subsector",
+    "peril_type",
+    "estimated_mortality_pct_sim",
+    "vet_referral_required_flag",
+    "provides_vet_diagnosis_flag"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "la_risk_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "risk_category_id": {
+      "type": "string"
+    },
+    "subsector": {
+      "type": "string"
+    },
+    "peril_type": {
+      "type": "string"
+    },
+    "estimated_mortality_pct_sim": {
+      "type": "number"
+    },
+    "vet_referral_required_flag": {
+      "type": "boolean"
+    },
+    "provides_vet_diagnosis_flag": {
+      "type": "boolean"
+    }
+  }
+}

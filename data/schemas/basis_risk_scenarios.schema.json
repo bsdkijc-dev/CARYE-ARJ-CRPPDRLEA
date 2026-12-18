@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/basis_risk_scenarios.schema.json",
+  "title": "basis_risk_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "basis_risk_id",
+    "trigger_id",
+    "exposure_id",
+    "real_loss_threshold_met",
+    "simulated_loss_idr",
+    "simulated_payout_idr",
+    "payout_gap_idr",
+    "exclusion_error_missed_loss",
+    "inclusion_error_false_payout",
+    "basis_risk_class"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "basis_risk_id": {
+      "type": "string"
+    },
+    "trigger_id": {
+      "type": "string"
+    },
+    "exposure_id": {
+      "type": "string"
+    },
+    "real_loss_threshold_met": {
+      "type": "boolean"
+    },
+    "simulated_loss_idr": {
+      "type": "integer"
+    },
+    "simulated_payout_idr": {
+      "type": "integer"
+    },
+    "payout_gap_idr": {
+      "type": "integer"
+    },
+    "exclusion_error_missed_loss": {
+      "type": "boolean"
+    },
+    "inclusion_error_false_payout": {
+      "type": "boolean"
+    },
+    "basis_risk_class": {
+      "type": "string"
+    }
+  }
+}

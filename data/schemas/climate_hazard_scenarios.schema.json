@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/climate_hazard_scenarios.schema.json",
+  "title": "climate_hazard_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "hazard_id",
+    "community_id",
+    "risk_category_id",
+    "hazard_type",
+    "severity_index_sim",
+    "return_period_years_sim",
+    "duration_days_sim",
+    "hazard_class"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "hazard_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "risk_category_id": {
+      "type": "string"
+    },
+    "hazard_type": {
+      "type": "string"
+    },
+    "severity_index_sim": {
+      "type": "number"
+    },
+    "return_period_years_sim": {
+      "type": "integer"
+    },
+    "duration_days_sim": {
+      "type": "integer"
+    },
+    "hazard_class": {
+      "type": "string"
+    }
+  }
+}

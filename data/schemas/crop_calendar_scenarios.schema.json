@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/crop_calendar_scenarios.schema.json",
+  "title": "crop_calendar_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "calendar_id",
+    "community_id",
+    "risk_category_id",
+    "crop_group",
+    "planting_month_start",
+    "cycle_days_sim",
+    "irrigation_dependency",
+    "extension_officer_referral_flag"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "calendar_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "risk_category_id": {
+      "type": "string"
+    },
+    "crop_group": {
+      "type": "string"
+    },
+    "planting_month_start": {
+      "type": "integer"
+    },
+    "cycle_days_sim": {
+      "type": "integer"
+    },
+    "irrigation_dependency": {
+      "type": "string"
+    },
+    "extension_officer_referral_flag": {
+      "type": "boolean"
+    }
+  }
+}

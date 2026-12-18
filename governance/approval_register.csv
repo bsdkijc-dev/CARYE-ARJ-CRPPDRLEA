@@ -1,0 +1,6 @@
+gate,status,date,notes
+Phase_1_Read_Only_Audit,COMPLETED,2026-12-18,Environment & official Indonesian sources audited.
+Phase_2_Architecture_Gate,APPROVED,2026-12-18,28-dataset schema & regulatory matrix approved.
+Phase_3_Local_Synthetic_Prototype,COMPLETED,2026-12-18,6102 synthetic rows generated locally; external actions LOCKED.
+Phase_4_QA_and_Reports,COMPLETED,2026-12-18,200+ pytest checks, 4 charts & 14 reports generated locally.
+Phase_5_Human_Review_and_Handoff,PENDING_APPROVAL,2026-12-18,Zero external uploads/outreach without written authorization.

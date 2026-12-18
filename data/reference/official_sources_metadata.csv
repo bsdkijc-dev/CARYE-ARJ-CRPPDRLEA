@@ -1,0 +1,6 @@
+source_id,institution,portal,verified_date,data_class,notes
+REF-OJK,Otoritas Jasa Keuangan (OJK),https://www.ojk.go.id/id/regulasi/,2026-12-18,OFFICIAL_REFERENCE_METADATA,"POJK 8/2024, SEOJK 14/2024, POJK 22/2023; parametric standardization target shifted to 2027."
+REF-BMKG-FC,BMKG,https://www.bmkg.go.id/data/prakiraan-cuaca,2026-12-18,OFFICIAL_REFERENCE_METADATA,"3-day village JSON forecast, 60 req/min/IP, mandatory attribution."
+REF-BMKG-CAP,BMKG,https://www.bmkg.go.id/data/cap,2026-12-18,OFFICIAL_REFERENCE_METADATA,"Nowcast XML/CAP alerts by sub-district, 60 req/min/IP, mandatory attribution."
+REF-BPK-JDIH,JDIH BPK,https://peraturan.bpk.go.id/,2026-12-18,OFFICIAL_REFERENCE_METADATA,"UU 40/2014, UU 4/2023, UU 4/2026, Permentan 30/2023 (revokes 40/2015), UU 19/2013, UU 27/2022."
+REF-BNPB,BNPB / BPHN,https://bphn.go.id/data/documents/AE%20UU%20NO%2024%20Tahun%202007%20Tentang%20Penanggulangan%20Bencana.pdf,2026-12-18,OFFICIAL_REFERENCE_METADATA,UU 24/2007 Disaster Management framework.

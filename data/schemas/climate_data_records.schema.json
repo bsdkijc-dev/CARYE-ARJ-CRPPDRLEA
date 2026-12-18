@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/climate_data_records.schema.json",
+  "title": "climate_data_records",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "climate_record_id",
+    "community_id",
+    "data_class",
+    "source_institution_label",
+    "variable_name",
+    "value_sim",
+    "unit",
+    "quality_flag",
+    "is_observed_bmkg"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "climate_record_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "data_class": {
+      "type": "string"
+    },
+    "source_institution_label": {
+      "type": "string"
+    },
+    "variable_name": {
+      "type": "string"
+    },
+    "value_sim": {
+      "type": "number"
+    },
+    "unit": {
+      "type": "string"
+    },
+    "quality_flag": {
+      "type": "string"
+    },
+    "is_observed_bmkg": {
+      "type": "boolean"
+    }
+  }
+}

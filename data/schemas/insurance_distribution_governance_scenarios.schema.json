@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/insurance_distribution_governance_scenarios.schema.json",
+  "title": "insurance_distribution_governance_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "governance_id",
+    "product_id",
+    "partner_type",
+    "licence_verified_status",
+    "conflict_of_interest_disclosed",
+    "commission_transparency_flag",
+    "complaint_sla_days_sim"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "governance_id": {
+      "type": "string"
+    },
+    "product_id": {
+      "type": "string"
+    },
+    "partner_type": {
+      "type": "string"
+    },
+    "licence_verified_status": {
+      "type": "string"
+    },
+    "conflict_of_interest_disclosed": {
+      "type": "boolean"
+    },
+    "commission_transparency_flag": {
+      "type": "boolean"
+    },
+    "complaint_sla_days_sim": {
+      "type": "integer"
+    }
+  }
+}

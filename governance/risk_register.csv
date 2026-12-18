@@ -1,0 +1,6 @@
+risk_id,category,description,severity,mitigation
+RSK-01,regulatory,OJK parametric standardization target shifted to 2027,HIGH,Flagged REGULATORY_UNCERTAINTY_PARAMETRIC.
+RSK-02,synthetic_confusion,Users misreading simulated payouts as real offers,HIGH,Hard synthetic_flag + is_real_offer=False.
+RSK-03,basis_risk,Exclusion errors leaving harmed producers unpaid,HIGH,Disaggregated exclusion/inclusion metrics computed.
+RSK-04,employment,Unpaid volunteering misclassified as paid work,MEDIUM,demand_verified_flag & paid_flag enforced.
+RSK-05,privacy,Accidental PII ingestion under UU 27/2022 PDP,HIGH,Zero PII synthetic archetypes + automated scan.

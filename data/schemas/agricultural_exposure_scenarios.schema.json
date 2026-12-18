@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/carye-61/schemas/agricultural_exposure_scenarios.schema.json",
+  "title": "agricultural_exposure_scenarios",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status",
+    "exposure_id",
+    "producer_segment_id",
+    "hazard_id",
+    "exposed_value_idr_sim",
+    "production_cycle_phase",
+    "water_dependency_score_sim",
+    "simulated_loss_ratio",
+    "simulated_loss_idr",
+    "baseline_recovery_days_sim"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "exposure_id": {
+      "type": "string"
+    },
+    "producer_segment_id": {
+      "type": "string"
+    },
+    "hazard_id": {
+      "type": "string"
+    },
+    "exposed_value_idr_sim": {
+      "type": "integer"
+    },
+    "production_cycle_phase": {
+      "type": "string"
+    },
+    "water_dependency_score_sim": {
+      "type": "number"
+    },
+    "simulated_loss_ratio": {
+      "type": "number"
+    },
+    "simulated_loss_idr": {
+      "type": "integer"
+    },
+    "baseline_recovery_days_sim": {
+      "type": "integer"
+    }
+  }
+}
