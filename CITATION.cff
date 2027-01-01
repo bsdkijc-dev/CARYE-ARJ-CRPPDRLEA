@@ -1,4 +1,27 @@
 cff-version: 1.2.0
-title: CARYE-ARJ-CRPPDRLEA v1.0 (Micro-Agent 61)
-version: 1.0.0
-date-released: 2026-12-18
+message: "If you use this repository or its data, please cite the dataset below."
+title: "CARYE-ARJ-CRPPDRLEA v1.1.0 (Micro-Agent 61)"
+type: software
+version: 1.1.0
+date-released: 2027-01-01
+authors:
+  - family-names: Mustafa
+    given-names: Cecep
+    orcid: "https://orcid.org/0000-0003-0037-497X"
+    affiliation: "Indonesian Judicial College (BSDK, Mahkamah Agung RI)"
+repository-code: "https://github.com/bsdkijc-dev/CARYE-ARJ-CRPPDRLEA"
+license: MIT
+preferred-citation:
+  type: dataset
+  title: "CARYE-61 Agricultural Risk Justice Synthetic Pilot"
+  version: 1.1.0
+  year: 2027
+  doi: 10.34740/kaggle/dsv/25589484
+  url: "https://www.kaggle.com/datasets/judicialcollege/carye-61-ag-risk-justice-synthetic-pilot"
+  publisher:
+    name: Kaggle
+  license: CC-BY-4.0
+  authors:
+    - family-names: Mustafa
+      given-names: Cecep
+      orcid: "https://orcid.org/0000-0003-0037-497X"
