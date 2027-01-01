@@ -7,6 +7,8 @@
 
 Models premium-to-annual-income ratios across 0%, 25%, 50%, and 80% subsidy tiers (`insurance_affordability_scenarios`, n=200). See `reports/evaluation/figures/affordability_by_subsidy_tier.png`.
 
+**Updated in v1.1.0 (1 January 2027):** products marked as not eligible no longer get a subsidy. 180 of 200 scenarios stay at or below 2% of yearly income (190 in version 1.0.0). The chart shows the new values.
+
 ## Evidence vs. Assumptions vs. Simulated Outputs
 
 - **Verified evidence:** Official Indonesian statutory/portal metadata isolated in `data/reference/official_sources_metadata.csv`.
